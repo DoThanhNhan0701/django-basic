@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+nhan/
+
+# Django
+*.log
+*.pot
+*.py,cover
+*.sqlite3
+*.sqlite3-journal
+
+# DRF & tests
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.coverage
+coverage.xml
+htmlcov/
+
+# IDEs & editors
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+*.private
+
+# Collected/static output (if used)
+staticfiles/
+
+# Ignore uploaded media stored under app static
+ecourses/courses/static/courses/*
+ecourses/courses/static/lessons/*
+ecourses/courses/static/uploads/* 
